@@ -1,0 +1,5 @@
+estimator,rmse_ticks
+mid,0.5000
+weighted_mid,0.4559
+micro_price,0.4561
+hit_rate_sign,0.6544
